@@ -12,7 +12,7 @@ authors = [
 ]
 description = "A high-level quantum programming language"
 readme = "README.md"
-requires-python = ">=3.11, <3.14"
+requires-python = ">=3.11, <3.15"
 classifiers = [
     "Intended Audience :: Science/Research",
     "Operating System :: OS Independent",
