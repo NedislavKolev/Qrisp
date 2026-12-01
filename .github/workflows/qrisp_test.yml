@@ -12,6 +12,7 @@ on:
   push:
     branches:
       - main
+      - check_new_ubuntu_version
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
